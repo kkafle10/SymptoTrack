@@ -1,0 +1,51 @@
+Date,Symptom Type,Intensity,Duration (hrs),Notes,Tags
+2026-10-10,Insomnia,3,3.4,Mind racing,"caffeine, screen time, alcohol"
+2026-10-10,Tension Headache,5,2.5,Tight neck and shoulders,
+2026-10-11,Heartburn,2,1.6,Worse when lying down,
+2026-10-13,Migraine,7,2.9,Took pain reliever,poor sleep
+2026-10-13,Tension Headache,3,2.8,Tight neck and shoulders,screen time
+2026-10-14,Migraine,8,5.5,Light sensitivity,"screen time, caffeine, skipped meal"
+2026-10-15,Anxiety,4,3.2,Before a deadline,
+2026-10-15,Migraine,7,5.3,Took pain reliever,"caffeine, poor sleep, skipped meal"
+2026-10-18,Fatigue,5,5.7,Long shift,poor sleep
+2026-10-18,Lower Back Pain,5,6.6,Stiff in the morning,
+2026-10-19,Lower Back Pain,4,11.1,Lifting at work,travel
+2026-10-19,Migraine,7,3.2,Aura before it started,"screen time, poor sleep"
+2026-10-24,Nausea,5,1.6,"Mild, passed quickly",travel
+2026-10-25,Joint Pain,6,7.6,Knees after a run,exercise
+2026-10-26,Migraine,8,1.9,Took pain reliever,"screen time, caffeine, skipped meal"
+2026-10-29,Migraine,5,3.2,Light sensitivity,"caffeine, poor sleep, skipped meal"
+2026-10-29,Tension Headache,4,3.8,Dull band of pain,screen time
+2026-10-30,Fatigue,4,8.2,Needed a nap,"poor sleep, caffeine"
+2026-10-30,Tension Headache,5,4.9,Tight neck and shoulders,stress
+2026-10-31,Insomnia,6,4.0,Could not fall asleep,
+2026-10-31,Lower Back Pain,3,8.7,Stiff in the morning,travel
+2026-11-02,Insomnia,3,3.3,Could not fall asleep,"screen time, alcohol"
+2026-11-05,Brain Fog,7,6.2,Hard to find words,
+2026-11-05,Fatigue,5,6.6,Afternoon slump,caffeine
+2026-11-08,Anxiety,6,2.8,Before a deadline,
+2026-11-08,Fatigue,3,7.6,Hard to focus,"poor sleep, caffeine"
+2026-11-08,Tension Headache,6,5.3,Dull band of pain,"screen time, stress"
+2026-11-09,Lower Back Pain,3,12.3,Lifting at work,travel
+2026-11-11,Insomnia,4,5.6,Woke at 3 am,screen time
+2026-11-11,Migraine,8,1.8,Light sensitivity,"screen time, skipped meal"
+2026-11-14,Anxiety,7,2.7,Before a deadline,
+2026-11-22,Anxiety,5,2.4,Before a deadline,stress
+2026-11-22,Dizziness,5,0.6,Brief spinning,skipped meal
+2026-11-22,Muscle Soreness,3,28.4,After a new workout,exercise
+2026-11-24,Nausea,5,2.3,"Mild, passed quickly","skipped meal, travel"
+2026-11-26,Dizziness,2,0.5,When standing up quickly,
+2026-11-26,Fatigue,5,3.6,Afternoon slump,"poor sleep, caffeine"
+2026-11-28,Fatigue,4,6.5,Long shift,caffeine
+2026-11-30,Insomnia,5,2.3,Could not fall asleep,alcohol
+2026-12-01,Tension Headache,6,3.9,Tight neck and shoulders,"screen time, stress"
+2026-12-02,Heartburn,5,3.0,After a spicy dinner,caffeine
+2026-12-03,Fatigue,3,5.0,Needed a nap,
+2026-12-03,Migraine,8,5.0,Light sensitivity,
+2026-12-04,Heartburn,4,1.9,Worse when lying down,alcohol
+2026-12-04,Migraine,7,5.1,Had to lie down,"screen time, caffeine, skipped meal"
+2026-12-05,Brain Fog,6,6.6,Hard to find words,
+2026-12-06,Nausea,5,1.1,After lunch,travel
+2026-12-12,Fatigue,7,3.7,Needed a nap,"poor sleep, caffeine"
+2026-12-12,Joint Pain,6,2.8,Wrists after typing,
+2026-12-13,Migraine,9,5.0,Light sensitivity,"screen time, caffeine"

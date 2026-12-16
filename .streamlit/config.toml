@@ -1,0 +1,15 @@
+# Streamlit theme: the app's colors and fonts.
+[theme]
+base = "light"
+primaryColor = "#0F766E"            # teal: buttons, sliders, selected items
+backgroundColor = "#F6F8FB"         # page background
+secondaryBackgroundColor = "#FFFFFF" # sidebar, inputs
+textColor = "#0F172A"
+font = "sans serif"
+baseRadius = "0.6rem"
+
+[client]
+toolbarMode = "minimal"   # hides the developer "Deploy" button
+
+[browser]
+gatherUsageStats = false

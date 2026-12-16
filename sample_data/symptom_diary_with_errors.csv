@@ -1,0 +1,51 @@
+Date,Symptom Type,Intensity,Duration (hrs),Notes,Tags
+2026-10-07,Anxiety,5,1.3,Before a deadline,
+2026-10-07,Dizziness,3,0.6,Brief spinning,
+2026-10-07,Migraine,7,3.9,Woke up with it,"screen time, skipped meal"
+,Muscle Soreness,4,23.9,missing date,exercise
+2026-10-09,Migraine,5,3.7,Took pain reliever,"caffeine, skipped meal"
+"Oct 12, 2026",Brain Fog,4,6.6,"unusual date style, still valid",poor sleep
+2026-10-13,Insomnia,5,2.1,Could not fall asleep,"screen time, alcohol"
+2026-13-45,Tension Headache,7,3.4,impossible date,
+2026-10-15,Joint Pain,4,3.3,Wrists after typing,"exercise, weather"
+2026-10-15,Migraine,6,3.1,Had to lie down,skipped meal
+2026-10-16,Fatigue,6,6.7,Needed a nap,
+2026-10-16,,6,6.2,missing symptom,"caffeine, skipped meal"
+2026-10-17,Dizziness,5,0.5,Brief spinning,
+2026-10-17,Migraine,6,5.6,Woke up with it,skipped meal
+2026-10-19,Migraine,8,5,Had to lie down,"screen time, caffeine, poor sleep, skipped meal"
+2026-10-23,Insomnia,,4.7,missing severity,"caffeine, screen time"
+2026-10-24,Heartburn,4,1.7,After a spicy dinner,caffeine
+2026-10-24,Migraine,6,3.6,Woke up with it,"caffeine, skipped meal"
+2026-10-29,Migraine,4,5.2,Aura before it started,"poor sleep, skipped meal"
+2026-10-30,Lower Back Pain,14,7.2,severity out of range,exercise
+2026-10-31,Lower Back Pain,8,10.1,Stiff in the morning,
+2026-11-02,Heartburn,6,2.7,After a spicy dinner,caffeine
+2026-11-02,Insomnia,5,4.9,Mind racing,"caffeine, screen time"
+next Tuesday,Fatigue,6,3.6,date is not a date,"poor sleep, caffeine"
+2026-11-04,Tension Headache,4,2.5,Eased after a walk,screen time
+2026-11-07,Nausea,3,0.7,"Mild, passed quickly",skipped meal
+2026-11-08,Nausea,2,1.6,After lunch,
+2026-11-09,Fatigue,5,5,Needed a nap,poor sleep
+2026-11-09,Migraine,bad,4.9,severity not a number,"screen time, poor sleep, skipped meal"
+2026-11-12,Nausea,3,2.3,After lunch,
+11/13/2026,Heartburn,5,2,"unusual date style, still valid","alcohol, caffeine"
+2026-11-14,Insomnia,7,1.5,Could not fall asleep,screen time
+2026-11-16,Anxiety,4,2.1,Before a deadline,
+2026-11-16,Tension Headache,0,3.8,severity below 1,stress
+2026-11-17,Fatigue,4,8.9,Afternoon slump,"poor sleep, caffeine"
+2026-11-20,Anxiety,5,2.6,Tight chest,
+2026-11-20,Tension Headache,7,4.1,Tight neck and shoulders,"screen time, stress"
+2026-11-23,Joint Pain,6,3.9,Wrists after typing,weather
+2026-11-25,Lower Back Pain,6,-3,"negative duration (row kept, duration blanked)",
+2026-11-26,Brain Fog,7,6.7,Slow thinking,
+2026-11-26,Insomnia,8,3.1,Mind racing,"caffeine, screen time"
+2026-11-28,Fatigue,6,2.9,Long shift,poor sleep
+,Tension Headache,3,1.5,missing date,stress
+2026-12-03,Tension Headache,6,3.2,Dull band of pain,
+2026-12-05,Migraine,6,2,Took pain reliever,screen time
+2026-12-06,Anxiety,6,3.1,Tight chest,
+2026-12-06,Fatigue,4,99,"duration above 72 (row kept, duration blanked)",caffeine
+2026-12-09,Lower Back Pain,6,8.6,Stiff in the morning,travel
+2026-12-12,Fatigue,4,4.6,Afternoon slump,
+2026-12-13,Fatigue,6,4.9,Long shift,caffeine
